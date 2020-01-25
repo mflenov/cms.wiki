@@ -19,27 +19,27 @@ Open CMS:
 https://localhost:6001/fcmsmanager/home
 Go to Config->Filters and add the next filters: 
 
-![](http://www.profwebdev.com/fcms/filters.jpg)
+![](http://www.profwebdev.com/fcms/filters.jpg?v=1)
 
 -	IsLoggedIn – Boolean – the content will appear on the screen only if the user is logged in. 
 -	IsActive – Boolean – if the content is active. 
 -	DateRange – DateRange – the date range, the content should be available. 
 That the filters we are going to use to pull content from the system. On the screenshots, you might see one more filter – Card, but we are not going to use it yet. 
 
-![](http://www.profwebdev.com/fcms/repositories.jpg)
+![](http://www.profwebdev.com/fcms/repositories.jpg?v=1)
 
 Click on Content Definition and define the content you want to see on this page. The sample project has 3 pieces of content. We are going to work with the Title for now:
 
-![](http://www.profwebdev.com/fcms/contentdef.jpg)
+![](http://www.profwebdev.com/fcms/contentdef.jpg?v=1)
 
 The configuration step complete. Now we can actually create content we can pull from the code. 
 Go back to the repository home page and this time click on the Home Page link rather than Content Definition. You should see the content we just defined: 
 
-![](http://www.profwebdev.com/fcms/repository.jpg)
+![](http://www.profwebdev.com/fcms/repository.jpg?v=1)
 
 Open titles. Now you can define various titles you can to show based on the filters we defined in the tool. I created 3 content items:
 
-![](http://www.profwebdev.com/fcms/content.jpg)
+![](http://www.profwebdev.com/fcms/content.jpg?v=1)
 
 Now we can pull the content based on the filter you provide. Open _ViewIMports.cshtml and add FCms Extensions:
 
