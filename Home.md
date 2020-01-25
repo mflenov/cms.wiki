@@ -14,7 +14,11 @@ Quite often we need to show different titles depending on what date is today. Th
 Open CMS:
 https://localhost:6001/fcmsmanager/home
 Go to Config->Filters and add the next filters: 
- 
--	IsLoggedIn - Boolean
--	DateRange – DateRange
+
 ![](http://www.profwebdev.com/fcms/filters.jpg)
+
+-	IsLoggedIn – Boolean – the content will appear on the screen only if the user is logged in. 
+-	IsActive – Boolean – if the content is active. 
+-	DateRange – DateRange – the date range, the content should be available. 
+That the filters we are going to use to pull content from the system. On the screenshots, you might see one more filter – Card, but we are not going to use it yet. 
+
