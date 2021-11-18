@@ -24,12 +24,14 @@ Run sample project:
 
 
 ## Building SPA (Angular) project
-install Angular:
+Install Angular cli:
+
 `npm install -g @angular/cli`
 
 Building backend:
 
 `cd cms/FCmsManagerAngular/`
+
 `dotnet build`
 
 Starting backend: 
@@ -39,7 +41,9 @@ Starting backend:
 Building frontend:
 
 `cd cms/FCmsManagerAngular/ui`
+
 `npm install`
+
 `ng build`
 
 Starting frontend: 
