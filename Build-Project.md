@@ -14,13 +14,13 @@ To be able to build the project you need:
 
 Now you should be able to build the project with Visual Studio or command-line tools. To build the project using command-line tools run the next command:
 
-`cd FCmsManager`
-`dotnet build`
+`cd FCmsManager
+dotnet build`
 
 Run sample project:
 
-`cd FCmsSample`
-`dotnet run`
+`cd FCmsSample
+dotnet run`
 
 
 ## Building SPA (Angular) project
