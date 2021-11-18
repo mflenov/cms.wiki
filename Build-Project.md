@@ -28,18 +28,22 @@ install Angular:
 `npm install -g @angular/cli`
 
 Building backend:
+
 `cd cms/FCmsManagerAngular/`
 `dotnet build`
 
 Starting backend: 
+
 `dotnet run`
 
 Building frontend:
+
 `cd cms/FCmsManagerAngular/ui`
 `npm install`
 `ng build`
 
 Starting frontend: 
+
 `ng serve`
 
 
