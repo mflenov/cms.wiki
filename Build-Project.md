@@ -2,7 +2,7 @@ To be able to build the project you need:
 
 1. .NET SDK (https://dotnet.microsoft.com/download)
 
-2. TypeScript + jQuery support: 
+2. TypeScript
 
 3. install NodeJS (https://nodejs.org/en/)
 
