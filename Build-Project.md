@@ -16,7 +16,7 @@ Install Angular cli:
 
 Building backend:
 
-`cd cms/FCmsManagerAngular/`
+`cd cms/FCmsAdmin/`
 
 `dotnet build`
 
@@ -26,7 +26,7 @@ Starting backend:
 
 Building frontend:
 
-`cd cms/FCmsManagerAngular/ui`
+`cd cms/FCmsAdmin/ui`
 
 `npm install`
 
