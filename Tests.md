@@ -4,6 +4,7 @@ I’m a huge fun of unit and integration tests. Every time I merge something to 
 All integration tests should be in the Integration category: 
 
 `[Trait("Category", "Integration")]`
+
 `public class DbSearchDataTest`
 
 Integration tests use local database and at this point cannot be executed on the git server. 
