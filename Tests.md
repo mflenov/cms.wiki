@@ -22,6 +22,7 @@ I want to use Cypress to run the UI tests. I started working on the UI tests, bu
 UI tests are located in the FCmsAdminUITests folder. To run the test, you need to install Cypress:
 
 `cd FCmsAdminUITests`
+
 `npm i`
 
 Open the cypress test window: 
