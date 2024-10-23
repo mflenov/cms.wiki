@@ -1,10 +1,17 @@
 # Windows configuration and build
+
 ./Scripts/Windows/configure.bat - this file installs all required dependencies including databases
+
 ./Scripts/Windows/fullbuild.bat - full build
 
 # Linux configuration and build
+
 chmod +x ./Scripts/Linux/configure.sh
+
 sudo ./Scripts/Linux/configure.sh
+
+chmod +x ./Scripts/Linux/fullbuild.sh
+
 ./Scripts/Linux/fullbuild.sh
 
 # Manual setup
