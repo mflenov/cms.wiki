@@ -1,3 +1,8 @@
+# Windows configuration and build
+/configure.bat - this file installs all required dependencies including databases
+/fullbuild.bat - full build
+
+# Manual setup
 To be able to build the project you need:
 
 1. .NET SDK (https://dotnet.microsoft.com/download)
@@ -36,4 +41,8 @@ Starting frontend:
 
 `ng serve`
 
+## DB configuration
+
+PostgreSQL docker command:
+docker run --name fcmspgdb -e POSTGRES_PASSWORD=password -d postgres
 
