@@ -1,6 +1,11 @@
 # Windows configuration and build
-/configure.bat - this file installs all required dependencies including databases
-/fullbuild.bat - full build
+./Scripts/Windows/configure.bat - this file installs all required dependencies including databases
+./Scripts/Windows/fullbuild.bat - full build
+
+# Linux configuration and build
+chmod +x ./Scripts/Linux/configure.sh
+sudo ./Scripts/Linux/configure.sh
+./Scripts/Linux/fullbuild.sh
 
 # Manual setup
 To be able to build the project you need:
