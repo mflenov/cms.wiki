@@ -4,12 +4,12 @@ Have you seen code like the one bellow in the cshtml files?
 
 @if Model.Member.IsLoggedIn {
 
-      &lt;h1>Welcome back&lt;/h1>
+      <h1>Welcome back</h1>
 
 }
 else {
 
-       &lt;h1>Hello&lt;/h1>
+       <h1>Hello</h1>
 
 }
 
