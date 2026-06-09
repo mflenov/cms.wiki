@@ -3,10 +3,14 @@ I believe CMS (Content Management System) should not be just a database or file 
 Have you seen code like the one bellow in the cshtml files?
 
 @if Model.Member.IsLoggedIn {
+
       &lt;h1>Welcome back&lt;/h1>
+
 }
 else {
+
        &lt;h1>Hello&lt;/h1>
+
 }
 
 What if the marketing team wants you to make something configurable based on such parameters – you don’t need to write extra code; CMS can make such decisions for you. 
